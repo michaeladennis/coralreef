@@ -1,0 +1,1 @@
+This coral reef model will visualize the population dynamics of coral over time. This model will reflect the population from 2004-2024 with various large events, potentially impacting coral populations.
