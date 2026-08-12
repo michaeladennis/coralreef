@@ -20,7 +20,7 @@ print(reef)
 
 # STEP 2: Create vectors `years` and `coral_cover_pct`
 years <- seq(2004, 2024, by = 2)
-coral_cover_pct <- integer(11)
+coral_cover_pct <- integer(length(years))
 
 # Your vectors should look like this
 # > years
@@ -64,26 +64,4 @@ for (t in 2:length(years)) {
         # Update the reef accordingly
         if (coral_outcome <= 3) {
           # Mortality
-          print("Coral died")
-          # Update the reef
-          reef[r, c] <- 0
-        } else {
-          # Survival
-          print("Coral survived")
-          # Update the reef
-          reef[r, c] <- 1
-        }
-      }
-    }
-  }
-  print(paste("year:", years[t]))
-  print(reef)
-
-  # STEP 9: Update coral_cover_pct
-  coral_cover_pct[t] <- mean(reef)
-}
-coral_cover_pct
-# When correct, your code will produce this result for the coral cover percent:
-#  [1] 0.32 0.32 0.32 0.32 0.32 0.32 0.24 0.20 0.16 0.16 0.12
-
-
+          pri
